@@ -3,3 +3,6 @@ venv/
 __pycache__/
 uploads/
 *.pdf
+
+chat_history.json
+progress.json
