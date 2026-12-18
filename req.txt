@@ -1,0 +1,24 @@
+streamlit
+
+# LangChain and AI Agent
+langchain>=1.0.0,<2.0.0
+langchain-community
+
+# Vector database
+langchain-chroma
+
+# Embeddings
+langchain-huggingface
+sentence-transformers
+
+# Google Gemini
+langchain-google-genai>=4.0.0
+
+# PDF processing
+pypdf
+
+# Environment variables
+python-dotenv
+
+# Educational diagrams
+graphviz
