@@ -5,12 +5,11 @@ class EmbeddingManager:
 
     def __init__(self):
 
-        print("Loading local embedding model...")
+        print("Loading embedding model...")
 
         try:
             self.model = SentenceTransformer(
-                "sentence-transformers/all-MiniLM-L6-v2",
-                local_files_only=True
+                "sentence-transformers/all-MiniLM-L6-v2"
             )
 
             print("Embedding model loaded successfully!")
@@ -18,8 +17,7 @@ class EmbeddingManager:
         except Exception as error:
 
             raise RuntimeError(
-                "Could not load the locally cached embedding model. "
-                "Check that all model files have been downloaded."
+                f"Could not load the embedding model: {error}"
             ) from error
 
     # GENERATE DOCUMENT EMBEDDINGS
